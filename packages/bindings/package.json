@@ -1,6 +1,6 @@
 {
   "name": "@kuest/bindings",
-  "version": "0.14.2",
+  "version": "0.14.3",
   "description": "Internal API bindings for the unified SDK",
   "repository": {
     "type": "git",
@@ -78,7 +78,7 @@
   "sideEffects": false,
   "dependencies": {
     "@kuest/types": "workspace:*",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   },
   "scripts": {
     "build": "tsup",

@@ -53,9 +53,7 @@ describe('validation', () => {
 
       expect(formatInputZodError(result.error)).toMatchInlineSnapshot(`
         "Fix the following issues:
-        - Unrecognized key: "slug"
         - Unrecognized key: "id"
-        - id: Invalid input: expected string, received number
         - slug: Too small: expected string to have >=1 characters"
       `);
     });

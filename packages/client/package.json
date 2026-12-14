@@ -1,6 +1,6 @@
 {
   "name": "@kuest/sdk",
-  "version": "0.14.3",
+  "version": "0.14.4",
   "description": "Unified Polygon prediction-market client",
   "repository": {
     "type": "git",
@@ -98,7 +98,7 @@
     "it-pushable": "^3.2.3",
     "ky": "^1.14.3",
     "ox": "^0.14.16",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   },
   "publishConfig": {
     "access": "public"
